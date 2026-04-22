@@ -1,7 +1,7 @@
 # Portfolio ⚡️ 
 > Portfolio Software Developer!
 
-> https://guvanchhojamov.github.io/portfolio/
+<!-- > https://guvanchhojamov.github.io/portfolio/ -->
 
 ### Website Preview
 <p align="center"> 
